@@ -14,7 +14,7 @@
   <text x="400" y="100" font-family="'Courier New', monospace" font-size="13" fill="#ffffff" text-anchor="end">18.9%</text>
   <text x="20" y="128" font-family="'Courier New', monospace" font-size="14" fill="#cccccc">CSS</text>
   <rect x="140" y="119" width="180" height="8" fill="#333333"/>
-  <rect x="140" y="119" width="26.9" height="8" fill="#cc0000"/>
+  <rect x="140" y="119" width="27.0" height="8" fill="#cc0000"/>
   <text x="400" y="128" font-family="'Courier New', monospace" font-size="13" fill="#ffffff" text-anchor="end">15.0%</text>
   <text x="20" y="156" font-family="'Courier New', monospace" font-size="14" fill="#cccccc">HTML</text>
   <rect x="140" y="147" width="180" height="8" fill="#333333"/>
