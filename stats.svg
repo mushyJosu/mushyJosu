@@ -5,7 +5,7 @@
   </text>
   <line x1="20" y1="44" x2="400" y2="44" stroke="#333333" stroke-width="1"/>
   <text x="20" y="72" font-family="'Courier New', monospace" font-size="14" fill="#cccccc">Repositorios públicos</text>
-  <text x="400" y="72" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#cc0000" text-anchor="end">19</text>
+  <text x="400" y="72" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#cc0000" text-anchor="end">21</text>
   <text x="20" y="100" font-family="'Courier New', monospace" font-size="14" fill="#cccccc">Estrellas recibidas</text>
   <text x="400" y="100" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#cc0000" text-anchor="end">0</text>
   <text x="20" y="128" font-family="'Courier New', monospace" font-size="14" fill="#cccccc">Commits</text>
